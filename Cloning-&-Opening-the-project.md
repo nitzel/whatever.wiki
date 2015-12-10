@@ -13,7 +13,7 @@
 2. If 1. failed
   - Righclick (`NotWhatever.uproject`) and select `Generate Visual Studio project files`
   - Open the Solution-file (`NotWhatever.sln`) with VS2015
-  - Compile the two projects in the right (right click, build)
+  - Compile the two projects in the right (right click, build) with target `Development Editor, Win64`
 
 
 ***
