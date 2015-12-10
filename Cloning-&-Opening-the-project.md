@@ -1,4 +1,4 @@
-#Cloning the project
+#Cloning & Opening the project
 
 ## Prerequisites
 - Epic Games Launcher
