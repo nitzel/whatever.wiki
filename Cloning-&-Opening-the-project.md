@@ -5,7 +5,6 @@
   - Unreal Engine `v4.10.1` (newer may work, too)
 - Visual Studio 2015 (e.g. community)
 - Cloned project
-- Copied `StarterContent` to `whatever/Content/StarterContent`
 
 ## Opening the project
 1. Try opening the project file (`NotWhatever.uproject`)
